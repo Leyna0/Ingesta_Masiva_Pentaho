@@ -1,0 +1,24 @@
+#######################################################################
+WARNING:  no libwebkitgtk-1.0 detected, some features will be unavailable
+    Consider installing the package with apt-get or yum.
+    e.g. 'sudo apt-get install libwebkitgtk-1.0-0'
+#######################################################################
+Nov 27, 2026 4:13:48 AM sun.util.locale.provider.LocaleProviderAdapter <clinit>
+WARNING: COMPAT locale provider will be removed in a future release
+2026-11-27 04:13:50.945 - Pan - Logging is at level : Basic
+2026-11-27 04:13:50.952 - Pan - Start of run.
+2026-11-27 04:13:51.111 - Pan - Executing transformation locally
+2026-11-27 04:13:51.114 - TR_Ingesta_Masiva_Transacciones - Dispatching started for transformation [TR_Ingesta_Masiva_Transacciones]
+2026-11-27 04:13:51.133 - Carte - Installing timer to purge stale objects after 1440 minutes.
+2026-11-27 04:13:51.151 - Cargar stg_transacciones.0 - Connected to database [PostgreSQL_Destino] (commit=1000)
+2026-11-27 04:13:51.699 - Leer watermark.0 - Finished reading query, closing connection
+2026-11-27 04:13:51.712 - Leer watermark.0 - Finished processing (I=1, O=0, R=0, W=1, U=0, E=0)
+2026-11-27 04:13:51.853 - Extraer incremental.0 - Finished reading query, closing connection
+2026-11-27 04:13:51.854 - Extraer incremental.0 - Finished processing (I=3, O=0, R=1, W=3, U=0, E=0)
+2026-11-27 04:13:51.855 - Estandarizar tipos.0 - Finished processing (I=0, O=0, R=3, W=3, U=0, E=0)
+2026-11-27 04:13:51.856 - Estado N-A a nulo.0 - Finished processing (I=0, O=0, R=3, W=3, U=0, E=0)
+2026-11-27 04:13:51.858 - Estado vacio a nulo.0 - Finished processing (I=0, O=0, R=3, W=3, U=0, E=0)
+2026-11-27 04:13:51.860 - Imputar nulos.0 - Finished processing (I=0, O=0, R=3, W=3, U=0, E=0)
+2026-11-27 04:13:51.862 - Ordenar por clave y fecha.0 - Finished processing (I=0, O=0, R=3, W=3, U=0, E=0)
+2026-11-27 04:13:51.866 - Conservar ultima version.0 - Finished processing (I=0, O=0, R=3, W=3, U=0, E=0)
+2026-11-27 04:13:52.001 - Cargar stg_transacciones.0 - Finished processing (I=0, O=3, R=3, W=3, U=0, E=0)

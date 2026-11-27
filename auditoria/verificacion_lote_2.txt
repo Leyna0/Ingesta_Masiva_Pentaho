@@ -1,0 +1,6 @@
+2 | C002 | 35.00 | 2026-01-01 | Pagado | 2026-01-01 12:01:00.000
+6 | C006 | 60.00 | 2026-01-01 | Pendiente | 2026-01-01 12:00:06.000
+7 | C007 | 70.00 | 2026-01-01 | Pagado | 2026-01-01 12:02:00.000
+rows=3 total=165.00
+Nov 27, 2026 4:13:48 AM org.hsqldb.persist.Logger logInfoEvent
+INFO: Database closed
